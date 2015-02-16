@@ -1,1 +1,1 @@
-Welcome to the scientilla wiki!
+Welcome to the Scientilla wiki!

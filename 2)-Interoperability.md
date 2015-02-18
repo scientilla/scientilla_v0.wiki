@@ -1,6 +1,6 @@
 SCIENTILLA provides a system to connect your installation to external web resources. While you can manually configure any service, we provide you with some example settings that match the most popular databases around the web.
 
-To use a particular configuration right-click on one of the links near the "EXAMPLE SETTINGS" texts and save the file on your computer. After that log into your SCIENTILLA installation, go to the Other Resources area and use the "Import" button to start the procedure for the importation of the downloaded configuration file.
+To use a particular configuration right-click on one of the links near the "EXAMPLE SETTINGS" texts and save the file on your computer. After that log into your SCIENTILLA installation, go to the "Other Resources" area and use the "Import" button to start the procedure for the importation of the downloaded configuration file.
 
 # ORCID
 

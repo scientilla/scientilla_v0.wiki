@@ -4,7 +4,7 @@ To use a particular configuration right-click on one of the links near the "EXAM
 
 # ORCID
 
-> ORCID provides a persistent digital identifier that distinguishes you from every other researcher and, through integration in key research workflows such as manuscript and grant submission, supports automated linkages between you and your professional activities ensuring that your work is recognized. From [www.orcid.org]
+> ORCID provides a persistent digital identifier that distinguishes you from every other researcher and, through integration in key research workflows such as manuscript and grant submission, supports automated linkages between you and your professional activities ensuring that your work is recognized. [www.orcid.org]
 
 _EXAMPLE SETTINGS_: [ORCID.json](https://raw.githubusercontent.com/scientilla/scientilla-resource-examples/master/ORCID.json)
 
